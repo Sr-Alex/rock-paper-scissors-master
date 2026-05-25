@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="32x32"
+			href="./images/favicon-32x32.png" />
+
+		<title>Frontend Mentor | Rock, Paper, Scissors</title>
+
+		<link rel="stylesheet" href="./styles/styles.css" />
+
+		<style>
+			.attribution {
+				font-size: 11px;
+				text-align: center;
+			}
+			.attribution a {
+				color: hsl(228, 45%, 44%);
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<figure>
+				<img src="./images/logo.svg" alt="Rock, Paper, Scissors" />
+			</figure>
+			<div class="score-container">
+				<h4>SCORE</h4>
+				<h1 class="score-counter">12</h1>
+			</div>
+		</header>
+
+		<main>
+			<section class="selectHandContainer">
+				<a href="pages/game.html">
+					<figure class="hand-connection">
+						<img src="./images/bg-triangle.svg" alt="" />
+					</figure>
+					<button class="hand-button hand-paper">
+						<img src="./images/icon-paper.svg" alt="" />
+					</button>
+					<button class="hand-button hand-scissors">
+						<img src="./images/icon-scissors.svg" alt="" />
+					</button>
+					<button class="hand-button hand-rock">
+						<img src="./images/icon-rock.svg" alt="" />
+					</button>
+				</a>
+			</section>
+			<div id="rulesContainer">
+				<button id="rulesButton">RULES</button>
+				<section id="rulesModal">
+					<h1>RULES</h1>
+					<figure id="rulesHands">
+						<img src="images/image-rules.svg" alt="Hands rules" />
+					</figure>
+					<button id="closeRules" class="close-button">
+						<img src="./images/icon-close.svg" alt="close modal" />
+					</button>
+				</section>
+			</div>
+		</main>
+
+		<footer class="attribution">
+			Challenge by
+			<a
+				href="https://www.frontendmentor.io?ref=challenge"
+				target="_blank"
+				>Frontend Mentor</a
+			>. Coded by
+			<a target="_blank" href="https://github.com/sr-alex">Sr-Alex</a>.
+		</footer>
+
+		<script src="./scripts/index.js"></script>
+	</body>
+</html>

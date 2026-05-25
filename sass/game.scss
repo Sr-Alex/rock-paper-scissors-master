@@ -1,0 +1,81 @@
+@use "base";
+
+#gameMain {
+	width: 100%;
+	margin: 2rem 0;
+
+	#players {
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+
+		font-weight: bolder;
+		font-size: 1rem;
+
+		h3 {
+			max-width: 7rem;
+
+			overflow-x: hidden;
+
+			text-wrap: nowrap;
+			text-overflow: ellipsis;
+		}
+
+		span {
+			font-size: 2rem;
+			letter-spacing: 1rem;
+		}
+	}
+
+	#gameStats {
+		width: 100%;
+		text-align: center;
+	}
+}
+
+#gameContainer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	width: 100%;
+	margin: 4rem 0;
+
+	h1 {
+		font-size: 4rem;
+		letter-spacing: 0.25rem;
+		font-style: italic;
+	}
+
+	#selectingPhase {
+		position: relative;
+		height: 20rem;
+		aspect-ratio: 1/1;
+
+		border-radius: 100%;
+
+		background: rgba($color: #000000, $alpha: 0.25);
+	}
+
+	#gameResultPhase {
+		display: none;
+		flex-direction: column;
+
+		width: 100%;
+		
+				h2 {
+					margin: 2rem 0;
+		
+					font-size: 3rem;
+					font-style: italic;
+					text-align: center;
+				}
+
+		#gameResultHands {
+			display: flex;
+			justify-content: space-evenly;
+			align-items: center;
+		}
+
+	}
+}

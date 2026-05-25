@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="32x32"
+			href="../images/favicon-32x32.png" />
+
+		<title>Frontend Mentor | Rock, Paper, Scissors</title>
+
+		<link rel="stylesheet" href="../styles/styles.css" />
+		<link rel="stylesheet" href="../styles/game.css">
+		</style>
+	</head>
+	<body>
+		<header>
+			<figure>
+				<img src="../images/logo.svg" alt="Rock, Paper, Scissors" />
+			</figure>
+			<div class="score-container">
+				<h4>SCORE</h4>
+				<h1 class="score-counter">12</h1>
+			</div>
+		</header>
+
+		<main id="gameMain">
+			<div id="players">
+			</div>
+			<div id="gameContainer">
+				<div id="selectingPhase">
+					<div class="selectHandContainer">
+						<figure class="hand-connection">
+							<img/>
+						</figure>
+						<button id="paperHand" class="hand-button hand-paper">
+							<img/>
+						</button>
+						<button id="scissorsHand" class="hand-button hand-scissors">
+							<img/>
+						</button>
+						<button id="rockHand" class="hand-button hand-rock">
+							<img/>
+						</button>
+					</div>
+				</div>	
+				<div id="gameResultPhase">
+					<div id="gameResultHands">
+						<div class="handContainer">
+							<figure class="hand-button">
+								<img>
+							</figure>
+						</div>
+						<h2>
+							<strong>
+								<i>VS</i>
+							</strong>
+						</h2>
+						<div class="handContainer">
+							<figure class="hand-button">
+								<img>
+							</figure>
+						</div>
+					</div>
+					<h2 id="gameResult"></h2>
+				</div>
+			</div>
+			<section id="gameStats">
+			</section>
+		</main>
+
+		<footer class="attribution">
+			Challenge by
+			<a
+				href="https://www.frontendmentor.io?ref=challenge"
+				target="_blank"
+				>Frontend Mentor</a
+			>. Coded by
+			<a target="_blank" href="https://github.com/sr-alex">Sr-Alex</a>.
+		</footer>
+
+		<script type="module" src="../scripts/game.js"></script>
+	</body>
+</html>

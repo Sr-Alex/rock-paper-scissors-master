@@ -1,0 +1,271 @@
+@use "base";
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	width: 80%;
+	max-width: 800px;
+	height: 7.5rem;
+
+	margin: 0 auto;
+	padding: 1rem 1rem 1rem 2rem;
+
+	border: 0.25rem solid base.$color-gray-600;
+	border-radius: 0.5rem;
+
+	figure {
+		width: 6.5em;
+		height: fit-content;
+		margin: 0;
+
+		img {
+			width: 100%;
+			height: 100%;
+
+			object-fit: fill;
+		}
+	}
+}
+
+footer {
+	width: 100%;
+	height: fit-content;
+
+	position: fixed;
+	bottom: 4px;
+}
+
+.hand-button {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	height: 9rem;
+	aspect-ratio: 1/1;
+
+	border-radius: 50%;
+	border: solid 1rem black;
+
+	background-color: white;
+
+	img {
+		width: 3rem;
+		aspect-ratio: 1/1;
+	}
+}
+
+.hand-button:disabled {
+	filter: brightness(0.5);
+}
+
+.rules-hand {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	width: 9rem;
+	aspect-ratio: 1/1;
+
+	border-radius: 50%;
+	border: solid 1rem base.$color-gray-600;
+
+	background-color: white;
+
+	img {
+		width: 3.5rem;
+		aspect-ratio: 1/1;
+	}
+}
+
+.hand-paper {
+	border-color: base.$color-blue-500;
+	box-shadow:
+		inset 0 0.5rem 0 #00000025,
+		0 0.5rem 0 base.$color-blue-700;
+
+	img {
+		content: url("../images/icon-paper.svg");
+	}
+}
+.hand-scissors {
+	border-color: base.$color-gold-500;
+	box-shadow:
+		inset 0 0.5rem 0 #00000025,
+		0 0.5rem 0 base.$color-gold-600;
+
+	img {
+		content: url("../images/icon-scissors.svg");
+	}
+}
+.hand-rock {
+	border-color: base.$color-red-600;
+	box-shadow:
+		inset 0 0.5rem 0 #00000025,
+		0 0.5rem 0 base.$color-red-800;
+
+	img {
+		content: url("../images/icon-rock.svg");
+	}
+}
+
+.close-button {
+	width: 1.5rem;
+	aspect-ratio: 1/1;
+
+	border: none;
+	background-color: transparent;
+
+	img {
+		width: 100%;
+		height: 100%;
+
+		object-fit: fill;
+	}
+}
+
+.score-container {
+	width: 5.5rem;
+	height: 100%;
+	padding: 0.5rem 0 0.25rem 0;
+
+	text-align: center;
+	background: white;
+
+	border-radius: 0.25rem;
+
+	h4 {
+		letter-spacing: 1px;
+		text-align: center;
+
+		font-size: 0.75rem;
+		font-weight: 600;
+		color: base.$color-blue-700;
+	}
+
+	.score-counter {
+		margin: 0;
+
+		line-height: 3rem;
+		font-size: 3rem;
+		font-weight: 700;
+		color: base.$color-navy-900;
+	}
+}
+
+.selectHandContainer {
+	height: 12rem;
+	aspect-ratio: 1/1;
+
+	position: absolute;
+	top: 50%;
+	left: 50%;
+
+	transform: translate(-50%, -50%);
+
+	.hand-connection {
+		height: 100%;
+		aspect-ratio: 1/1;
+
+		img {
+			width: 100%;
+			height: 100%;
+
+			content: url("../images/bg-triangle.svg");
+		}
+	}
+
+	.hand-paper {
+		position: absolute;
+		top: 0;
+		left: 0;
+		transform: translate(-50%, -50%);
+	}
+
+	.hand-scissors {
+		position: absolute;
+		top: 0;
+		left: 100%;
+		transform: translate(-50%, -50%);
+	}
+
+	.hand-rock {
+		position: absolute;
+		top: 100%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+	}
+}
+
+#rulesContainer {
+	#rulesButton {
+		position: absolute;
+		bottom: 4rem;
+		left: 50%;
+
+		transform: translate(-50%);
+
+		height: fit-content;
+		padding: 0.5rem 1.5rem;
+
+		letter-spacing: 0.1rem;
+		font-weight: 600;
+
+		color: white;
+		background-color: transparent;
+
+		border: 2px solid base.$color-gray-600;
+		border-radius: 0.5rem;
+	}
+
+	#rulesModal {
+		display: none;
+		position: absolute;
+		top: 0;
+		left: 0;
+		z-index: 64;
+
+		width: 100%;
+		height: 100%;
+
+		background-color: white;
+
+		.close-button {
+			position: absolute;
+			bottom: 5rem;
+			left: 50%;
+
+			transform: translate(-50%);
+		}
+
+		h1 {
+			position: absolute;
+			top: 6rem;
+
+			width: 100%;
+
+			font-size: 3rem;
+			font-weight: 700;
+			text-align: center;
+
+			color: base.$color-navy-900;
+		}
+	}
+
+	#rulesHands {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+
+		transform: translate(-50%, -50%);
+
+		width: 24rem;
+		height: fit-content;
+
+		img {
+			width: 100%;
+			height: 100%;
+		}
+	}
+}

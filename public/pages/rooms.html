@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="32x32"
+			href="../images/favicon-32x32.png" />
+
+		<title>Frontend Mentor | Rock, Paper, Scissors</title>
+
+		<link rel="stylesheet" href="../styles/styles.css" />
+		<link rel="stylesheet" href="../styles/rooms.css" />
+	</head>
+	<body>
+		<header>
+			<figure>
+				<img src="../images/logo.svg" alt="Rock, Paper, Scissors" />
+			</figure>
+			<div class="score-container">
+				<h4>SCORE</h4>
+				<h1 class="score-counter">12</h1>
+			</div>
+		</header>
+
+		<main>
+			<section>
+				<ul id="roomsContainer"></ul>
+				<p id="roomsCount">ROOMS COUNT: <span>1</span> / 16</p>
+			</section>
+		</main>
+
+		<footer class="attribution">
+			Challenge by
+			<a
+				href="https://www.frontendmentor.io?ref=challenge"
+				target="_blank"
+				>Frontend Mentor</a
+			>. Coded by
+			<a target="_blank" href="https://github.com/sr-alex">Sr-Alex</a>.
+		</footer>
+
+		<script type="module" src="../scripts/rooms.js"></script>
+	</body>
+</html>

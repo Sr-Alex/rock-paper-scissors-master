@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  width: 100dvw;
+  height: 100dvh;
+  padding: 2.5rem 0 0 0;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  color: white;
+  background: radial-gradient(hsl(214, 47%, 23%), hsl(237, 48%, 15%));
+  background-attachment: fixed;
+}
+
+button {
+  cursor: pointer;
+}
+
+#gameMain {
+  width: 100%;
+  margin: 2rem 0;
+}
+#gameMain #players {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-weight: bolder;
+  font-size: 1rem;
+}
+#gameMain #players h3 {
+  max-width: 7rem;
+  overflow-x: hidden;
+  text-wrap: nowrap;
+  text-overflow: ellipsis;
+}
+#gameMain #players span {
+  font-size: 2rem;
+  letter-spacing: 1rem;
+}
+#gameMain #gameStats {
+  width: 100%;
+  text-align: center;
+}
+
+#gameContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 4rem 0;
+}
+#gameContainer h1 {
+  font-size: 4rem;
+  letter-spacing: 0.25rem;
+  font-style: italic;
+}
+#gameContainer #selectingPhase {
+  position: relative;
+  height: 20rem;
+  aspect-ratio: 1/1;
+  border-radius: 100%;
+  background: rgba(0, 0, 0, 0.25);
+}
+#gameContainer #gameResultPhase {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+}
+#gameContainer #gameResultPhase h2 {
+  margin: 2rem 0;
+  font-size: 3rem;
+  font-style: italic;
+  text-align: center;
+}
+#gameContainer #gameResultPhase #gameResultHands {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+/*# sourceMappingURL=game.css.map */

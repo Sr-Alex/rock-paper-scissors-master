@@ -1,0 +1,233 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  width: 100dvw;
+  height: 100dvh;
+  padding: 2.5rem 0 0 0;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  color: white;
+  background: radial-gradient(hsl(214, 47%, 23%), hsl(237, 48%, 15%));
+  background-attachment: fixed;
+}
+
+button {
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  max-width: 800px;
+  height: 7.5rem;
+  margin: 0 auto;
+  padding: 1rem 1rem 1rem 2rem;
+  border: 0.25rem solid hsl(246, 11%, 37%);
+  border-radius: 0.5rem;
+}
+header figure {
+  width: 6.5em;
+  height: fit-content;
+  margin: 0;
+}
+header figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+footer {
+  width: 100%;
+  height: fit-content;
+  position: fixed;
+  bottom: 4px;
+}
+
+.hand-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 9rem;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  border: solid 1rem black;
+  background-color: white;
+}
+.hand-button img {
+  width: 3rem;
+  aspect-ratio: 1/1;
+}
+
+.hand-button:disabled {
+  filter: brightness(0.5);
+}
+
+.rules-hand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 9rem;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  border: solid 1rem hsl(246, 11%, 37%);
+  background-color: white;
+}
+.rules-hand img {
+  width: 3.5rem;
+  aspect-ratio: 1/1;
+}
+
+.hand-paper {
+  border-color: hsl(230, 89%, 62%);
+  box-shadow: inset 0 0.5rem 0 rgba(0, 0, 0, 0.1450980392), 0 0.5rem 0 hsl(229, 64%, 46%);
+}
+.hand-paper img {
+  content: url("../images/icon-paper.svg");
+}
+
+.hand-scissors {
+  border-color: hsl(39, 89%, 49%);
+  box-shadow: inset 0 0.5rem 0 rgba(0, 0, 0, 0.1450980392), 0 0.5rem 0 hsl(28, 76%, 44%);
+}
+.hand-scissors img {
+  content: url("../images/icon-scissors.svg");
+}
+
+.hand-rock {
+  border-color: hsl(349, 71%, 52%);
+  box-shadow: inset 0 0.5rem 0 rgba(0, 0, 0, 0.1450980392), 0 0.5rem 0 hsl(347, 75%, 35%);
+}
+.hand-rock img {
+  content: url("../images/icon-rock.svg");
+}
+
+.close-button {
+  width: 1.5rem;
+  aspect-ratio: 1/1;
+  border: none;
+  background-color: transparent;
+}
+.close-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.score-container {
+  width: 5.5rem;
+  height: 100%;
+  padding: 0.5rem 0 0.25rem 0;
+  text-align: center;
+  background: white;
+  border-radius: 0.25rem;
+}
+.score-container h4 {
+  letter-spacing: 1px;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: hsl(229, 64%, 46%);
+}
+.score-container .score-counter {
+  margin: 0;
+  line-height: 3rem;
+  font-size: 3rem;
+  font-weight: 700;
+  color: hsl(229, 25%, 31%);
+}
+
+.selectHandContainer {
+  height: 12rem;
+  aspect-ratio: 1/1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.selectHandContainer .hand-connection {
+  height: 100%;
+  aspect-ratio: 1/1;
+}
+.selectHandContainer .hand-connection img {
+  width: 100%;
+  height: 100%;
+  content: url("../images/bg-triangle.svg");
+}
+.selectHandContainer .hand-paper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+}
+.selectHandContainer .hand-scissors {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  transform: translate(-50%, -50%);
+}
+.selectHandContainer .hand-rock {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#rulesContainer #rulesButton {
+  position: absolute;
+  bottom: 4rem;
+  left: 50%;
+  transform: translate(-50%);
+  height: fit-content;
+  padding: 0.5rem 1.5rem;
+  letter-spacing: 0.1rem;
+  font-weight: 600;
+  color: white;
+  background-color: transparent;
+  border: 2px solid hsl(246, 11%, 37%);
+  border-radius: 0.5rem;
+}
+#rulesContainer #rulesModal {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 64;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+}
+#rulesContainer #rulesModal .close-button {
+  position: absolute;
+  bottom: 5rem;
+  left: 50%;
+  transform: translate(-50%);
+}
+#rulesContainer #rulesModal h1 {
+  position: absolute;
+  top: 6rem;
+  width: 100%;
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  color: hsl(229, 25%, 31%);
+}
+#rulesContainer #rulesHands {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24rem;
+  height: fit-content;
+}
+#rulesContainer #rulesHands img {
+  width: 100%;
+  height: 100%;
+}
+
+/*# sourceMappingURL=styles.css.map */
